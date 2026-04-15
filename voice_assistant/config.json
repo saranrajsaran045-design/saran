@@ -1,0 +1,10 @@
+{
+    "wake_word": "smart",
+    "voice_enabled": true,
+    "voice_rate": 200,
+    "voice_volume": 1.0,
+    "language": "en-US",
+    "webui_port": 5000,
+    "auto_start": false,
+    "last_directory": "C:/Users/smart"
+}

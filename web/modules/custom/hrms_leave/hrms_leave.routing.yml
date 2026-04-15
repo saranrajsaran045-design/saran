@@ -1,0 +1,7 @@
+hrms_leave.dashboard:
+  path: '/hrms/leave'
+  defaults:
+    _controller: '\\Drupal\\hrms_leave\\Controller\\LeaveDashboardController::dashboard'
+    _title: 'Leave Dashboard'
+  requirements:
+    _permission: 'access content'

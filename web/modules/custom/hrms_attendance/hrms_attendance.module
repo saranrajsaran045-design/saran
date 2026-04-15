@@ -1,0 +1,12 @@
+<?php
+/**
+ * Implements hook_theme().
+ */
+function hrms_attendance_theme() {
+  return [
+    'attendance_dashboard' => [
+      'variables' => ['record' => NULL],
+      'template' => 'attendance-dashboard',
+    ],
+  ];
+}

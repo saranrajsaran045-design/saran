@@ -1,0 +1,12 @@
+<?php
+/**
+ * Implements hook_theme().
+ */
+function hrms_leave_theme() {
+  return [
+    'leave_dashboard' => [
+      'variables' => ['leaves' => NULL],
+      'template' => 'leave-dashboard',
+    ],
+  ];
+}

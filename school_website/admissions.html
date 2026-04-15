@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admissions – My School</title>
+  <meta name="description" content="Apply to My School. Learn about admissions requirements, key dates, and financial aid.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- AOS Animation Library -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <!-- Custom stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ====================  HEADER  ==================== -->
+  <header class="site-header">
+    <div class="container flex-between">
+      <a href="index.html">
+        <img src="https://images.pexels.com/photos/8926556/pexels-photo-8926556.jpeg?cs=srgb&dl=pexels-thirdman-8926556.jpg&fm=jpg"
+             alt="My School logo" class="logo" loading="lazy">
+      </a>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="academics.html">Academics</a></li>
+          <li><a href="admissions.html" aria-current="page">Admissions</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ====================  MAIN CONTENT  ==================== -->
+  <main class="container py-5">
+
+    <!-- Page Hero -->
+    <section class="admissions-hero mb-5" data-aos="fade-up"></section>
+
+    <!-- How to Apply -->
+    <section class="content-box" data-aos="fade-up">
+      <h1 class="text-center mb-4">Admissions</h1>
+      <h2 class="section-title">How to Apply</h2>
+      <ol class="styled-list">
+        <li>Complete the online application form.</li>
+        <li>Submit required documents (birth certificate, previous transcripts, proof of residency).</li>
+        <li>Attend a campus tour and interview with admissions staff.</li>
+        <li>Receive admission decision within 2–4 weeks.</li>
+      </ol>
+      <p class="text-center mt-4">
+        <button class="btn primary" id="open-application">Start Application</button>
+      </p>
+    </section>
+
+    <!-- Key Dates -->
+    <section class="content-box" data-aos="fade-up">
+      <h2 class="section-title">Key Dates</h2>
+      <ul class="styled-list">
+        <li><strong>Application Opens:</strong> 1 May 2026</li>
+        <li><strong>Application Deadline:</strong> 31 July 2026</li>
+        <li><strong>Orientation:</strong> 15 August 2026</li>
+      </ul>
+    </section>
+
+    <!-- Financial Aid -->
+    <section class="content-box" data-aos="fade-up">
+      <h2 class="section-title">Financial Aid &amp; Scholarships</h2>
+      <p>We offer merit-based and need-based scholarships covering up to 50% of tuition. Download the <a href="#" class="text-link">scholarship guide (PDF)</a> for details.</p>
+    </section>
+
+  </main>
+
+  <!-- ====================  ADMISSION FORM MODAL  ==================== -->
+  <div id="application-modal" class="modal-overlay" aria-hidden="true" role="dialog" aria-labelledby="modal-title">
+    <div class="modal-content">
+      <button id="close-application" class="modal-close" aria-label="Close">&times;</button>
+      <h2 id="modal-title">Admission Application</h2>
+      <form id="admission-form" novalidate>
+        <div class="form-group">
+          <label for="app-name">Full Name</label>
+          <input type="text" id="app-name" name="name" required placeholder="Your full name">
+        </div>
+        <div class="form-group">
+          <label for="app-email">Email</label>
+          <input type="email" id="app-email" name="email" required placeholder="you@example.com">
+        </div>
+        <div class="form-group">
+          <label for="app-dob">Date of Birth</label>
+          <input type="date" id="app-dob" name="dob" required>
+        </div>
+        <div class="form-group">
+          <label for="app-grade">Desired Grade Level</label>
+          <select id="app-grade" name="grade" required>
+            <option value="" disabled selected>Select grade</option>
+            <option>Kindergarten</option>
+            <option>Primary</option>
+            <option>Middle</option>
+            <option>High School</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="app-message">Message <span class="optional">(optional)</span></label>
+          <textarea id="app-message" name="message" rows="4" placeholder="Any additional information"></textarea>
+        </div>
+        <button type="submit" class="btn primary" style="width:100%;">Submit Application</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ====================  FOOTER  ==================== -->
+  <footer class="site-footer">
+    <div class="container flex-between">
+      <p class="mb-0">&copy; 2026 My School. All rights reserved.</p>
+      <nav aria-label="Footer navigation">
+        <ul class="footer-links">
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Service</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- AOS & Modal Script -->
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({ once: true, duration: 800, offset: 120 });
+
+    // Modal logic
+    const openBtn    = document.getElementById('open-application');
+    const modal      = document.getElementById('application-modal');
+    const closeBtn   = document.getElementById('close-application');
+
+    function openModal() {
+      modal.style.display = 'flex';
+      modal.setAttribute('aria-hidden', 'false');
+      closeBtn.focus();
+    }
+    function closeModal() {
+      modal.style.display = 'none';
+      modal.setAttribute('aria-hidden', 'true');
+      openBtn.focus();
+    }
+
+    openBtn.addEventListener('click', e => { e.preventDefault(); openModal(); });
+    closeBtn.addEventListener('click', closeModal);
+    modal.addEventListener('click', e => { if (e.target === modal) closeModal(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && modal.style.display === 'flex') closeModal(); });
+
+    // Form submit
+    document.getElementById('admission-form').addEventListener('submit', e => {
+      e.preventDefault();
+      alert('Your application has been submitted. We will contact you soon.');
+      closeModal();
+      e.target.reset();
+    });
+  </script>
+
+  <!-- ==== AI CHATBOT WIDGET ==== -->
+  <div id="chatbot" class="chatbot-closed" aria-live="polite" aria-label="AI assistant">
+    <button id="chatbot-toggle" class="chatbot-toggle" aria-expanded="false" aria-controls="chatbot-panel">
+      💬
+    </button>
+    <div id="chatbot-panel" class="chatbot-panel" hidden>
+      <div class="chatbot-header">
+        <h3>Ask My School</h3>
+        <button id="chatbot-close" class="chatbot-close" aria-label="Close chat">✕</button>
+      </div>
+      <div id="chatbot-messages" class="chatbot-messages"></div>
+      <form id="chatbot-form" class="chatbot-form" autocomplete="off">
+        <input type="text" id="chatbot-input" placeholder="Type a question…" required />
+        <button type="submit">Send</button>
+      </form>
+    </div>
+  </div>
+
+</body>
+</html>
+

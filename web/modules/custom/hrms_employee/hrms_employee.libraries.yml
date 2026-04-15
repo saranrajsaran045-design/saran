@@ -1,0 +1,5 @@
+hrms_employee.common:
+  version: 1.x
+  css:
+    theme:
+      css/hrms.css: {}

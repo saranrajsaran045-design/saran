@@ -1,0 +1,11 @@
+name: HRMS Process
+type: module
+description: Orchestrates attendance, leave, payroll, and performance processes.
+package: HRMS
+core_version_requirement: ^10 || ^11
+dependencies:
+  - hrms_employee
+  - hrms_attendance
+  - hrms_leave
+  - hrms_payroll
+  - hrms_performance

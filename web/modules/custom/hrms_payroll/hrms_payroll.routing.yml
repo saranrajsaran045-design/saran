@@ -1,0 +1,7 @@
+hrms_payroll.dashboard:
+  path: '/hrms/payroll'
+  defaults:
+    _controller: '\\Drupal\\hrms_payroll\\Controller\\PayrollDashboardController::dashboard'
+    _title: 'Payroll Dashboard'
+  requirements:
+    _permission: 'access content'

@@ -1,0 +1,17 @@
+<?php
+
+/**
+ * @file
+ * Implements hook_cron() for the HRMS process runner.
+ */
+
+/**
+ * Implements hook_cron().
+ *
+ * Delegates the orchestration to the ProcessManager service.
+ */
+function hrms_process_cron() {
+  /** @var \Drupal\\hrms_process\\Service\\ProcessManager $manager */
+  $manager = \Drupal::service('hrms_process.manager');
+  $manager->run();
+}

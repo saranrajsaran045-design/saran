@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install:*)",
+      "Bash(python -c \"from ui.app import app; print\\('Import OK'\\)\")",
+      "Bash(timeout 3 python -c \"from ui.app import app; print\\('Import OK, Flask ready'\\)\")",
+      "Bash(python ui/app.py)",
+      "Bash(curl -s http://localhost:5000)",
+      "Bash(curl:*)",
+      "Bash(python main.py)",
+      "Bash(python -c ' *)",
+      "Bash(docker compose *)"
+    ]
+  }
+}

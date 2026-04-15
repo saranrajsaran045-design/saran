@@ -1,0 +1,12 @@
+<?php
+/**
+ * Implements hook_theme().
+ */
+function hrms_performance_theme() {
+  return [
+    'performance_dashboard' => [
+      'variables' => ['kpis' => NULL],
+      'template' => 'performance-dashboard',
+    ],
+  ];
+}

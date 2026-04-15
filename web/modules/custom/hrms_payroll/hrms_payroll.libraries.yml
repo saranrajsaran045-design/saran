@@ -1,0 +1,5 @@
+hrms_payroll.common:
+  version: 1.x
+  css:
+    theme:
+      css/hrms.css: {}

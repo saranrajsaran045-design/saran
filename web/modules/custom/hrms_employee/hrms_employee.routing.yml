@@ -1,0 +1,7 @@
+hrms_employee.dashboard:
+  path: '/hrms/employee'
+  defaults:
+    _controller: '\\Drupal\\hrms_employee\\Controller\\EmployeeDashboardController::dashboard'
+    _title: 'Employee Directory'
+  requirements:
+    _permission: 'access employee directory'

@@ -1,0 +1,17 @@
+<?php
+/**
+ * @file
+ * Theme hook implementations for HRMS Employee module.
+ */
+
+/**
+ * Implements hook_theme().
+ */
+function hrms_employee_theme() {
+  return [
+    'employee_dashboard' => [
+      'variables' => ['employees' => NULL],
+      'template' => 'employee-dashboard',
+    ],
+  ];
+}

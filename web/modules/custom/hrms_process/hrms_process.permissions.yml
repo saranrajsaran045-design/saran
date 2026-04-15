@@ -1,0 +1,4 @@
+run hrms process:
+  title: 'Run HRMS background processes (cron/on‑demand)'
+  description: 'Allows a user to manually trigger the HRMS process runner.'
+  restrict access: true

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact – My School</title>
+  <meta name="description" content="Get in touch with My School. Visit us, call, or send an email.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- AOS Animation Library -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <!-- Custom stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ====================  HEADER  ==================== -->
+  <header class="site-header">
+    <div class="container flex-between">
+      <a href="index.html">
+        <img src="https://images.pexels.com/photos/8926556/pexels-photo-8926556.jpeg?cs=srgb&dl=pexels-thirdman-8926556.jpg&fm=jpg"
+             alt="My School logo" class="logo" loading="lazy">
+      </a>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="academics.html">Academics</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ====================  MAIN CONTENT  ==================== -->
+  <main class="container py-5" data-aos="fade-up">
+    <h1 class="text-center mb-5">Contact Us</h1>
+
+    <div class="content-box" style="max-width:800px;margin:0 auto;">
+      <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:2rem;">
+
+        <!-- Contact Info -->
+        <div class="contact-info">
+          <h2 class="section-title" style="text-align:left;">Get in Touch</h2>
+          <p><strong>Address:</strong><br>123 School St, City, Country</p>
+          <p><strong>Phone:</strong><br>+1 234 567 890</p>
+          <p><strong>Email:</strong><br>info@myschool.edu</p>
+          <p class="mt-3"><strong>Office Hours:</strong><br>Mon–Fri, 8:00 AM – 4:00 PM</p>
+        </div>
+
+        <!-- Contact Form -->
+        <div>
+          <h2 class="section-title" style="text-align:left;">Send a Message</h2>
+          <form id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="contact-name">Name</label>
+              <input type="text" id="contact-name" name="name" required placeholder="Your Name">
+            </div>
+            <div class="form-group">
+              <label for="contact-email">Email</label>
+              <input type="email" id="contact-email" name="email" required placeholder="Your Email">
+            </div>
+            <div class="form-group">
+              <label for="contact-subject">Subject</label>
+              <input type="text" id="contact-subject" name="subject" placeholder="Subject">
+            </div>
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" name="message" rows="5" required placeholder="Your Message"></textarea>
+            </div>
+            <button type="submit" class="btn primary" style="width:100%;">Send Message</button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- ====================  FOOTER  ==================== -->
+  <footer class="site-footer">
+    <div class="container flex-between">
+      <p class="mb-0">&copy; 2026 My School. All rights reserved.</p>
+      <nav aria-label="Footer navigation">
+        <ul class="footer-links">
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Service</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Site Scripts -->
+  <script src="js/scripts.js"></script>
+
+  <!-- AOS & Contact Form -->
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({ once: true, duration: 800, offset: 120 });
+
+    // Contact form submit
+    document.getElementById('contact-form').addEventListener('submit', e => {
+      e.preventDefault();
+      alert('Thank you for your message. We will get back to you soon.');
+      e.target.reset();
+    });
+  </script>
+
+  <!-- ==== AI CHATBOT WIDGET ==== -->
+  <div id="chatbot" class="chatbot-closed" aria-live="polite" aria-label="AI assistant">
+    <button id="chatbot-toggle" class="chatbot-toggle" aria-expanded="false" aria-controls="chatbot-panel">
+      💬
+    </button>
+    <div id="chatbot-panel" class="chatbot-panel" hidden>
+      <div class="chatbot-header">
+        <h3>Ask My School</h3>
+        <button id="chatbot-close" class="chatbot-close" aria-label="Close chat">✕</button>
+      </div>
+      <div id="chatbot-messages" class="chatbot‑messages"></div>
+      <form id="chatbot‑form" class="chatbot‑form" autocomplete="off">
+        <input type="text" id="chatbot‑input" placeholder="Type a question…" required />
+        <button type="submit">Send</button>
+      </form>
+    </div>
+  </div>
+
+</body>
+</html>
+

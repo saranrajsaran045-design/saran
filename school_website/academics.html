@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Academics – My School</title>
+  <meta name="description" content="Explore My School's academic programs, curriculum, grade levels, and dedicated teachers.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- AOS Animation Library -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <!-- Custom stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ====================  HEADER  ==================== -->
+  <header class="site-header">
+    <div class="container flex-between">
+      <a href="index.html">
+        <img src="https://images.pexels.com/photos/8926556/pexels-photo-8926556.jpeg?cs=srgb&dl=pexels-thirdman-8926556.jpg&fm=jpg"
+             alt="My School logo" class="logo" loading="lazy">
+      </a>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="academics.html" aria-current="page">Academics</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ====================  MAIN CONTENT  ==================== -->
+  <main class="container py-5">
+
+    <!-- Page Hero -->
+    <section class="hero academics-hero" data-aos="fade-up">
+      <div class="hero-overlay">
+        <h1>Inspiring Minds, Shaping Futures</h1>
+        <p>Explore our innovative curriculum and dedicated educators.</p>
+        <a href="admissions.html" class="btn primary">Apply Now</a>
+      </div>
+    </section>
+
+    <!-- Curriculum Overview -->
+    <section class="content-box" data-aos="fade-up">
+      <h2 class="section-title">Curriculum Overview</h2>
+      <p>Our curriculum follows national standards while integrating project-based learning, STEAM (Science, Technology, Engineering, Arts, Mathematics) and language-immersion programs.</p>
+      <ul class="curriculum-features">
+        <li>Project-based Learning</li>
+        <li>STEAM Labs &amp; Workshops</li>
+        <li>Language Immersion</li>
+        <li>Community Service Projects</li>
+      </ul>
+    </section>
+
+    <!-- Grade Levels -->
+    <section class="content-box" data-aos="fade-up">
+      <h2 class="section-title">Grade Levels</h2>
+      <div class="grid grade-grid">
+        <article class="grade-card">
+          <h3>Kindergarten</h3>
+          <p><strong>Age:</strong> 3–5 years</p>
+          <p>Play-based learning, foundational literacy &amp; numeracy, and social-emotional development.</p>
+        </article>
+        <article class="grade-card">
+          <h3>Primary</h3>
+          <p><strong>Age:</strong> 6–10 years</p>
+          <p>Core subjects (Math, English, Science, Social Studies) plus arts, music, and physical education.</p>
+        </article>
+        <article class="grade-card">
+          <h3>Middle</h3>
+          <p><strong>Age:</strong> 11–13 years</p>
+          <p>STEAM labs, language enrichment, and exploratory electives to spark curiosity.</p>
+        </article>
+        <article class="grade-card">
+          <h3>High School</h3>
+          <p><strong>Age:</strong> 14–18 years</p>
+          <p>Advanced coursework, university-prep tracks, and terms of service.</p>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ====================  FOOTER  ==================== -->
+  <footer class="site-footer">
+    <div class="container flex-between">
+      <p class="mb-0">&copy; 2026 My School. All rights reserved.</p>
+      <nav aria-label="Footer navigation">
+        <ul class="footer-links">
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Service</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- AOS Animation Library -->
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({ once: true, duration: 800, offset: 120 });
+  </script>
+  <!-- Site Scripts -->
+  <script src="js/scripts.js"></script>
+
+  <!-- ==== AI CHATBOT WIDGET ==== -->
+  <div id="chatbot" class="chatbot-closed" aria-live="polite" aria-label="AI assistant">
+    <button id="chatbot-toggle" class="chatbot-toggle" aria-expanded="false" aria-controls="chatbot-panel">
+      💬
+    </button>
+    <div id="chatbot-panel" class="chatbot-panel" hidden>
+      <div class="chatbot-header">
+        <h3>Ask My School</h3>
+        <button id="chatbot-close" class="chatbot-close" aria-label="Close chat">✕</button>
+      </div>
+      <div id="chatbot-messages" class="chatbot-messages"></div>
+      <form id="chatbot-form" class="chatbot-form" autocomplete="off">
+        <input type="text" id="chatbot-input" placeholder="Type a question…" required />
+        <button type="submit">Send</button>
+      </form>
+    </div>
+  </div>
+
+</body>
+</html>
+

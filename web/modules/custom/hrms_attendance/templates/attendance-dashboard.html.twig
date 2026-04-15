@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Attendance Dashboard</title>
+</head>
+<body>
+  <h1>Attendance Dashboard</h1>
+  {% if record %}
+    <p>Checked in at: {{ record.check_in.value|date('Y-m-d H:i:s') }}</p>
+    {% if record.check_out.value %}
+      <p>Checked out at: {{ record.check_out.value|date('Y-m-d H:i:s') }}</p>
+    {% else %}
+      <p>You have not checked out yet.</p>
+    {% endif %}
+  {% else %}
+    <p>You have not checked in today.</p>
+  {% endif %}
+  <a href="{{ path('hrms_attendance.checkin') }}" class="button">Check In / Out</a>
+</body>
+</html>

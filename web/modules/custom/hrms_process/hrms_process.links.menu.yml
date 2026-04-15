@@ -1,0 +1,7 @@
+hrms_process.run:
+  title: 'Run HRMS processes'
+  description: 'Manually execute daily/monthly HRMS background jobs.'
+  route_name: hrms_process.run
+  parent: system.admin_content
+  weight: 20
+  permissions: ['run hrms process']

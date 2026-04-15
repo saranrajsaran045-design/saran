@@ -1,0 +1,8 @@
+speech_recognition>=3.10.0
+pyttsx3>=2.90
+flask>=3.0.0
+requests>=2.31.0
+pycaw>=20220416
+comtypes>=1.1.14
+pyautogui>=0.9.54
+duckduckgo-search>=4.0.0

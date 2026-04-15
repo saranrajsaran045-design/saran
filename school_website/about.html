@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About – My School</title>
+  <meta name="description" content="Learn about My School's history, mission, vision, and leadership team.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- AOS Animation Library -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <!-- Custom stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ====================  HEADER  ==================== -->
+  <header class="site-header">
+    <div class="container flex-between">
+      <a href="index.html">
+        <img src="https://images.pexels.com/photos/8926556/pexels-photo-8926556.jpeg?cs=srgb&dl=pexels-thirdman-8926556.jpg&fm=jpg"
+             alt="My School logo" class="logo" loading="lazy">
+      </a>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="academics.html">Academics</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ====================  MAIN CONTENT  ==================== -->
+  <main class="container py-5" data-aos="fade-up">
+
+    <!-- Page Hero -->
+    <div class="about-hero mb-5"></div>
+
+    <div class="content-box">
+      <h1 class="text-center mb-4">About Our School</h1>
+      <p>Founded in 1996, <strong>My School</strong> has grown from a small community centre into a leading educational institution serving over 1,500 students. Our mission is to nurture curiosity, foster critical thinking, and develop lifelong learners.</p>
+    </div>
+
+    <div class="content-box">
+      <h2 class="section-title">Our Vision</h2>
+      <p>We envision a world where every student is empowered to achieve their fullest potential, equipped with the skills to thrive in a rapidly changing society.</p>
+    </div>
+
+    <div class="content-box">
+      <h2 class="section-title">Leadership Team</h2>
+      <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:2rem;">
+        <div style="text-align:center;">
+          <img src="https://dcgschools.com/wp-content/uploads/2018/01/20818818_868420663334275_2560612797666480258_o.jpg"
+               alt="Jane Doe, Principal" style="border-radius:50%;width:150px;height:150px;object-fit:cover;margin-bottom:1rem;">
+          <h3>Jane Doe</h3>
+          <p class="text-muted">Principal</p>
+        </div>
+        <div style="text-align:center;">
+          <img src="https://images.pexels.com/photos/207756/pexels-photo-207756.jpeg?cs=srgb&dl=pexels-pixabay-207756.jpg&fm=jpg"
+               alt="John Smith, Vice Principal" style="border-radius:50%;width:150px;height:150px;object-fit:cover;margin-bottom:1rem;">
+          <h3>John Smith</h3>
+          <p class="text-muted">Vice Principal</p>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- ====================  FOOTER  ==================== -->
+  <footer class="site-footer">
+    <div class="container flex-between">
+      <p class="mb-0">&copy; 2026 My School. All rights reserved.</p>
+      <nav aria-label="Footer navigation">
+        <ul class="footer-links">
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Service</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- AOS Animation Library -->
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({ once: true, duration: 800, offset: 120 });
+  </script>
+  <!-- Site Scripts -->
+  <script src="js/scripts.js"></script>
+
+  <!-- ==== AI CHATBOT WIDGET ==== -->
+  <div id="chatbot" class="chatbot-closed" aria-live="polite" aria-label="AI assistant">
+    <button id="chatbot-toggle" class="chatbot-toggle" aria-expanded="false" aria-controls="chatbot-panel">
+      💬
+    </button>
+    <div id="chatbot-panel" class="chatbot-panel" hidden>
+      <div class="chatbot-header">
+        <h3>Ask My School</h3>
+        <button id="chatbot-close" class="chatbot-close" aria-label="Close chat">✕</button>
+      </div>
+      <div id="chatbot-messages" class="chatbot-messages"></div>
+      <form id="chatbot-form" class="chatbot-form" autocomplete="off">
+        <input type="text" id="chatbot-input" placeholder="Type a question…" required />
+        <button type="submit">Send</button>
+      </form>
+    </div>
+  </div>
+
+</body>
+</html>
+

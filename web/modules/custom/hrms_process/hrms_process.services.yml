@@ -1,0 +1,28 @@
+services:
+  hrms_process.attendance_absence_checker:
+    class: Drupal\\hrms_process\\Attendance\\AttendanceAbsenceChecker
+    arguments:
+      - '@entity_type.manager'
+      - '@logger.channel.hrms_process'
+
+  hrms_process.leave_approval_notifier:
+    class: Drupal\\hrms_process\\Leave\\LeaveApprovalNotifier
+    arguments:
+      - '@entity_type.manager'
+      - '@logger.channel.hrms_process'
+      - '@mail.manager'
+
+  hrms_process.monthly_payroll_generator:
+    class: Drupal\\hrms_process\\Payroll\\MonthlyPayrollGenerator
+    arguments:
+      - '@entity_type.manager'
+      - '@logger.channel.hrms_process'
+      - '@hrms_payroll.payslip_generator'
+      - '@request_stack'
+
+  hrms_process.manager:
+    class: Drupal\\hrms_process\\Service\\ProcessManager
+    arguments:
+      - '@hrms_process.attendance_absence_checker'
+      - '@hrms_process.leave_approval_notifier'
+      - '@hrms_process.monthly_payroll_generator'

@@ -1,0 +1,7 @@
+hrms_performance.dashboard:
+  path: '/hrms/performance'
+  defaults:
+    _controller: '\\Drupal\\hrms_performance\\Controller\\PerformanceDashboardController::dashboard'
+    _title: 'Performance Dashboard'
+  requirements:
+    _permission: 'access content'

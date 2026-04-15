@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "task": "test task from terminal",
+    "completed": false,
+    "created": "2026-04-15T09:11:23.753187"
+  },
+  {
+    "id": 2,
+    "task": "test todo",
+    "completed": false,
+    "created": "2026-04-15T10:28:31.802685"
+  }
+]

@@ -1,0 +1,7 @@
+hrms_attendance.dashboard:
+  path: '/hrms/attendance'
+  defaults:
+    _controller: '\\Drupal\\hrms_attendance\\Controller\\AttendanceDashboardController::dashboard'
+    _title: 'Attendance Dashboard'
+  requirements:
+    _permission: 'access content'

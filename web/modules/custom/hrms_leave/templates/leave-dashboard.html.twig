@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Leave Dashboard</title>
+</head>
+<body>
+  <h1>Leave Requests</h1>
+  <table class="table">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Employee ID</th>
+        <th>Type</th>
+        <th>Start</th>
+        <th>End</th>
+        <th>Status</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for row in leaves %}
+        <tr>
+          {% for cell in row %}
+            <td>{{ cell }}</td>
+          {% endfor %}
+        </tr>
+      {% else %}
+        <tr><td colspan="6">No leave requests found.</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  <a href="{{ path('hrms_leave.request_form') }}" class="button">Request New Leave</a>
+</body>
+</html>

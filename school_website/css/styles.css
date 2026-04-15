@@ -1,0 +1,21 @@
+/* 5️⃣ HERO SECTION */
+.hero {
+  /* Use a flexible height so the image doesn’t dominate the whole page */
+  min-height: 300px;   /* smaller minimum height */
+  height: auto;        /* let content dictate height */
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+  padding: 0 1rem;
+}
+
+@media (min-width: 768px) {
+  /* Keep the hero height flexible on larger screens */
+  .hero { min-height: 350px; height: auto; }
+  .hero h1 { font-size: 3rem; }
+}
+

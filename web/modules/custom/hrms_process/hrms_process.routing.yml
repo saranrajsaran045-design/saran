@@ -1,0 +1,7 @@
+hrms_process.dashboard:
+  path: '/hrms/dashboard'
+  defaults:
+    _controller: '\\Drupal\\hrms_process\\Controller\\ProcessDashboardController::dashboard'
+    _title: 'HRMS Dashboard'
+  requirements:
+    _permission: 'access content'

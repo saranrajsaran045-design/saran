@@ -1,0 +1,7 @@
+name: HRMS Employee
+type: module
+description: Employee management UI and assets.
+core_version_requirement: ^10 || ^11
+package: HRMS
+dependencies:
+  - hrms_employee

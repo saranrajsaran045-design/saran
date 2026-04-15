@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My School – Home</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap"
+        rel="stylesheet">
+
+  <!-- AOS Animation Library -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <!-- Custom stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+  <!-- ====================  HEADER / NAVBAR  ==================== -->
+  <header class="site-header">
+    <div class="container flex-between">
+
+      <!-- Brand / Logo -->
+      <a href="index.html">
+        <img src="https://images.pexels.com/photos/8926556/pexels-photo-8926556.jpeg?cs=srgb&dl=pexels-thirdman-8926556.jpg&fm=jpg"
+             alt="My School logo"
+             class="logo"
+             loading="lazy">
+      </a>
+
+      <!-- Navigation -->
+      <nav class="main-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="academics.html">Academics</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- ====================  HERO SECTION  ==================== -->
+  <section class="hero"
+           style="background-image:url('https://static.vecteezy.com/system/resources/previews/050/751/636/non_2x/education-and-learning-visuals-of-school-buildings-and-classrooms-free-photo.jpg');">
+    <div class="hero-content">
+      <h1>Welcome to <span>My School</span></h1>
+      <p>Inspiring excellence for the next generation.</p>
+      <a href="about.html" class="btn primary">Learn More</a>
+      <a href="admissions.html" class="btn secondary">Apply Now</a>
+    </div>
+  </section>
+
+  <!-- ====================  FACTS / QUICK STATS  ==================== -->
+  <section class="facts" data-aos="fade-up">
+    <div class="container">
+      <div class="facts-grid">
+        <div class="facts-card">
+          <h3>1500+</h3>
+          <small>Students</small>
+        </div>
+        <div class="facts-card">
+          <h3>85</h3>
+          <small>Qualified Teachers</small>
+        </div>
+        <div class="facts-card">
+          <h3>30</h3>
+          <small>Years of Excellence</small>
+        </div>
+        <div class="facts-card">
+          <h3>10</h3>
+          <small>National Awards</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================  ABOUT PREVIEW  ==================== -->
+  <section class="container py-5" data-aos="fade-up">
+    <div class="content-box text-center" style="max-width:700px;margin:0 auto;">
+      <h2>Why Choose My School?</h2>
+      <p>We combine rigorous academics with character development, offering a nurturing environment where every student can discover their potential and pursue their passions.</p>
+      <a href="about.html" class="btn primary">Learn More About Us</a>
+    </div>
+  </section>
+
+  <!-- ====================  FOOTER  ==================== -->
+  <footer class="site-footer">
+    <div class="container flex-between">
+      <p class="mb-0">&copy; 2026 My School. All rights reserved.</p>
+      <nav aria-label="Footer navigation">
+        <ul class="footer-links">
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Service</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- AOS Animation Library -->
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({ once: true, duration: 800, offset: 120 });
+  </script>
+  <!-- Site Scripts -->
+  <script src="js/scripts.js"></script>
+</body>
+</html>

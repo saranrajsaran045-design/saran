@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Performance Dashboard</title>
+</head>
+<body>
+  <h1>Performance Reviews</h1>
+  <table class="table">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>KPI</th>
+        <th>Rating</th>
+        <th>Period</th>
+        <th>Comments</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for row in kpis %}
+        <tr>
+          {% for cell in row %}
+            <td>{{ cell }}</td>
+          {% endfor %}
+        </tr>
+      {% else %}
+        <tr><td colspan="5">No performance records found.</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  <a href="{{ path('hrms_performance.add_form') }}" class="button">Add Review</a>
+</body>
+</html>

@@ -1,0 +1,12 @@
+<?php
+/**
+ * Implements hook_theme().
+ */
+function hrms_payroll_theme() {
+  return [
+    'payroll_dashboard' => [
+      'variables' => ['runs' => NULL],
+      'template' => 'payroll-dashboard',
+    ],
+  ];
+}
